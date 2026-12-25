@@ -1,0 +1,93 @@
+[
+    {
+        "title": "Archer Rougelike (On-Going)",
+        "description": "A rougelike game where player's primary weapon is a bow that can be enhanced with various effects and upgrades.",
+        "category": 0,
+        "team_size_solo": 1,
+        "tags": [
+            "Unity",
+            "Team Project",
+            "Game"
+        ],
+        "cover_image": "assets/images/archer_game.webp",
+        "links": {
+            "Coming Soon" : ""
+        }
+    },
+    {
+        "title": "Delivery Game",
+        "description": "An arcady-physics semi-openworld delivery game. You deliver packages with fast sporty cars, earn money to spend on better and faster cars.",
+        "category": 0,
+        "team_size_solo": 1,
+        "tags": [
+            "Unity",
+            "Solo Project",
+            "Game"
+        ],
+        "cover_image": "assets/images/delivery-racing.jpg",
+        "links": {
+            "View on Github ↗": "#",
+            "Play on Itch ↗": "#"
+        }
+    },
+    {
+        "title": "Keep it lit",
+        "description": "Developed a very small game in which you survive for 5 cold storms by keeping a bonefire lit.",
+        "category": 0,
+        "team_size_solo": 1,
+        "tags": [
+            "Unity",
+            "Solo Project",
+            "Game"
+        ],
+        "cover_image": "assets/images/keep_it_lit_cover.png",
+        "links": {
+            "Play on Itch ↗": "https://zentroz.itch.io/keep-it-lit"
+        }
+    },
+    {
+        "title": "3D Software Renderer",
+        "description": "Build a software renderer from scratch in C++. Implemented bounded box rasterisation and multi-threaded it to vastly improve performance.",
+        "category": 1,
+        "team_size_solo": 1,
+        "tags": [
+            "C++",
+            "Solo Project",
+            "Rendering"
+        ],
+        "cover_image": "assets/images/software-renderer-cover.png",
+        "links": {
+            "View on Github ↗": "https://github.com/Zentroz/software-renderer"
+        }
+    },
+    {
+        "title": "Flocking Simulation",
+        "description": "Simulated thousands of boids with flocking behaviour on GPU. Implemented sptial partitioning to improve frames per second.",
+        "category": 1,
+        "team_size_solo": 1,
+        "tags": [
+            "Unity",
+            "Solo Project",
+            "Rendering"
+        ],
+        "cover_image": "assets/images/Flocking.png",
+        "links": {
+            "View on Github ↗": "https://github.com/Zentroz/Flocking-Simulation"
+        }
+    },
+    {
+        "title": "Toon Shader",
+        "description": "Built a Toon shader with custom shadows and outline. Also built a custom inspector for easier changes and better readablity.",
+        "category": 1,
+        "team_size_solo": 1,
+        "tags": [
+            "Unity",
+            "Solo Project",
+            "Rendering"
+        ],
+        "cover_image": "assets/images/toon_shader_cover.png",
+        "links": {
+            "View on Github ↗": "https://github.com/Zentroz/Toon-Shader"
+        }
+    }
+]

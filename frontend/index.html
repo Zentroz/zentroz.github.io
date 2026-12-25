@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ashish - Portfolio</title>
+
+    <!-- 1. Link the Google Fonth -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Share+Tech&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+    <script src="scripts/projectLoader.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@winterrabe/glintjs/dist/glint-canvas.global.js" defer></script>
+    <script src="scripts/background.js" defer></script>
+</head>
+
+<body>
+    <canvas id="glcanvas"></canvas>
+    <nav>
+        <canvas id="glcanvas-navbar"></canvas>
+        <button class="navButton active" id="about-me-section-nav-button">Me</button>
+        <span class="nav-divider"></span>
+        <button class="navButton" id="projects-section-nav-button">Projects</button>
+    </nav>
+
+    <!-- Overview page -->
+
+    <section class="" id="about-me-section">
+        <h2>Hi, I am Ashish</h2>
+        <h1>I'm a Gameplay Programmer</h1>
+        <h3>This is my skillset</h3>
+        <div id="skills">
+            <span>C#</span><span>C++</span><span>Unity</span>
+        </div>
+        <div class="overview-buttons">
+            <!-- <button id="view-project-button"> View Projects → </button> -->
+        </div>
+    </section>
+
+    <!-- Projects-->
+    <section class="hidden" id="projects-section">
+        <div class="projects-filter">
+            <h2>Categories</h2>
+            <div class="project-filter-button-container">
+                <button class="project-filter-button active" id="all-project-filter-button">All</button>
+                <button class="project-filter-button" id="games-project-filter-button">Games</button>
+                <button class="project-filter-button" id="rendering-project-filter-button">Rendering</button>
+            </div>
+            <div id="projects-filter-divider"></div>
+            <h2>Tags</h2>
+            <div class="project-filter-tags-container">
+                <div class="project-filter-tag">Unity</div>
+                <div class="project-filter-tag">C++</div>
+                <div class="project-filter-tag">Solo</div>
+                <div class="project-filter-tag">Team</div>
+            </div>
+        </div>
+        <!-- <span id="projects-section-divider"></span> -->
+        <section class="project-area">
+            <h1>Projects</h1>
+            <div class="projects-container"></div>
+        </section>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="hidden" id="contact-section">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iusto similique ullam reiciendis ipsam
+        dignissimos,
+        quaerat expedita voluptate vel placeat labore cumque incidunt consequuntur corrupti ipsa. Cumque sequi optio
+        quisquam reiciendis?
+    </section>
+</body>
+
+</html>
